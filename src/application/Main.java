@@ -10,12 +10,14 @@ public class Main {
         System.out.println("Is the stack full? " + stack.isFull());
         System.out.println("Stack count: " + stack.count());
         System.out.println("Top: " + stack.getTop());
+        System.out.println("First element on the stack: " + stack.peek());
 
         stack.push("Maria");
         stack.push("João");
         stack.push("Ana");
 
         System.out.println("\nTop: " + stack.getTop());
+        System.out.println("First element on the stack: " + stack.peek());
         System.out.println("Is stack is empty? " + stack.isEmpty());
         System.out.println("Stack count: " + stack.count());
         System.out.println("Is the stack full? " + stack.isFull() + "\n");

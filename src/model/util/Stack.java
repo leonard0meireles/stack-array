@@ -25,6 +25,13 @@ public class Stack<T> {
         this.getArray()[this.getTop()] = item;
     }
 
+    public T peek(){
+        if(this.getTop() == -1){
+            return null;
+        }
+        return this.getArray()[this.getTop()];
+    }
+
     public T pop(){
         T item = this.getArray()[this.getTop()];
         this.setTop(this.top - 1);
