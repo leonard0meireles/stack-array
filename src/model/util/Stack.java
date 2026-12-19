@@ -19,6 +19,30 @@ public class Stack<T> {
         this.array = (T[]) new Object[size];
         this.top = -1;
     }
-    
+
+    public int getSize() {
+        return size;
+    }
+
+    private void setSize(int size) {
+        this.size = size;
+    }
+
+    public T[] getArray() {
+        return array;
+    }
+
+    private void setArray(T[] array) {
+        this.array = array;
+    }
+
+    public int getTop() {
+        return top;
+    }
+
+    private void setTop(int top) {
+        this.top = top;
+    }
+
     
 }
