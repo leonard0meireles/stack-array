@@ -25,8 +25,12 @@ public class Stack<T> {
         this.getArray()[this.getTop()] = item;
     }
 
+    public T pop(){
+        T item = this.getArray()[this.getTop()];
+        this.setTop(this.top - 1);
+        return item;
+    }
 
-    
     public int getSize() {
         return size;
     }
