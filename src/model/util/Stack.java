@@ -31,6 +31,10 @@ public class Stack<T> {
         return item;
     }
 
+    public boolean isEmpty(){
+        return (this.getTop() == -1);
+    }
+
     public int getSize() {
         return size;
     }
