@@ -20,6 +20,13 @@ public class Stack<T> {
         this.top = -1;
     }
 
+    public void push(T item){
+        this.setTop(this.top + 1);
+        this.getArray()[this.getTop()] = item;
+    }
+
+
+    
     public int getSize() {
         return size;
     }
