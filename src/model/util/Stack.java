@@ -1,5 +1,7 @@
 package model.util;
 
+import java.util.EmptyStackException;
+
 public class Stack<T> {
 
     private int size;
@@ -37,6 +39,9 @@ public class Stack<T> {
     }
 
     public T pop(){
+        if(this.isEmpty()){
+            throw new EmptyStackException();
+        }
         T item = this.getArray()[this.getTop()];
         this.setTop(this.top - 1);
         return item;
