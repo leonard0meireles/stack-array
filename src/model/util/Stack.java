@@ -32,8 +32,8 @@ public class Stack<T> {
     }
 
     public T peek(){
-        if(this.getTop() == -1){
-            return null;
+         if(this.isEmpty()){
+            throw new EmptyStackException();
         }
         return this.getArray()[this.getTop()];
     }
