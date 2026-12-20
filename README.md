@@ -1,7 +1,10 @@
+<p align="right"><a href="\README_pt-br.md">Leia em Português</a></p>
+
 # Stack with Arrays
 
-Implementação das pilhas (_Stacks_) do zero com vetores (_Arrays_) como prática de Estruturas de Dados (_Data Structures_) na liguagem de programação Java.
+Implementation of Stacks from zero with Arrays as practice of Data Structures in Java.
 
-# Tecnologias
+## Technologies
+
 - Java 25 LTS
 - Git
