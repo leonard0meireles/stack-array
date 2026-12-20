@@ -21,8 +21,12 @@ public class Stack<T> {
     }
 
     public void push(T item){
-        this.setTop(this.top + 1);
-        this.getArray()[this.getTop()] = item;
+        if(!this.isFull()){
+            this.setTop(this.top + 1);
+            this.getArray()[this.getTop()] = item;
+            return;
+        }
+        throw new StackOverflowError("Stack is full");
     }
 
     public T peek(){
