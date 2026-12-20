@@ -122,6 +122,12 @@ public class Stack<T> {
     private void setSize(int size) {
         this.size = size;
     }
+    /**
+     * Remove all the elements of the stack. The stack will be empty after this call returns. 
+     */
+    public void clear(){
+        this.setTop(-1);
+    }
 
     public T[] getArray() {
         return array;
