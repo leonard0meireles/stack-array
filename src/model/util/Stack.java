@@ -1,5 +1,6 @@
 package model.util;
 
+import java.util.Arrays;
 import java.util.EmptyStackException;
 
 /**
@@ -127,7 +128,7 @@ public class Stack<T> {
      * Remove all the elements of the stack. The stack will be empty after this call returns. 
      */
     public void clear(){
-        this.setTop(-1);
+        Arrays.fill(array, 0, top + 1, null);
     }
 
     public T[] getArray() {
