@@ -46,7 +46,7 @@ public class Stack<T> {
      * the stack is full.
      * 
      * @param item to be stack
-     * @throws StackOverflowError if the stack is full
+     * @throws IllegalStateException if the stack is full
      */
     public void push(T item) {
         if (!this.isFull()) {
@@ -54,7 +54,7 @@ public class Stack<T> {
             this.getArray()[this.getTop()] = item;
             return;
         }
-        throw new StackOverflowError("Stack is full");
+        throw new IllegalStateException("Stack is full");
     }
 
     /**
