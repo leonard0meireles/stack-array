@@ -84,6 +84,7 @@ public class Stack<T> {
             throw new EmptyStackException();
         }
         T item = this.getArray()[this.getTop()];
+        array[top] = null;
         this.setTop(this.top - 1);
         return item;
     }
