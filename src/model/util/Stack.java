@@ -131,7 +131,7 @@ public class Stack<T> {
         Arrays.fill(array, 0, top + 1, null);
     }
 
-    public T[] getArray() {
+    private T[] getArray() {
         return array;
     }
 
@@ -139,7 +139,7 @@ public class Stack<T> {
         this.array = array;
     }
 
-    public int getTop() {
+    private int getTop() {
         return top;
     }
 
